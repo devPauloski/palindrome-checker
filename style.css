@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  font: inherit;
+}
+
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.5;
+  color: hsl(0, 0%, 35%);
+  background-color: hsl(286, 45%, 54%);
+  display: grid;
+  place-content: center;
+  min-block-size: 100vh;
+}
+
+.wrapper {
+  background-color: white;
+  max-inline-size: 31.25rem;
+  inline-size: 90%;
+  margin-inline: auto;
+  padding: 1.25rem;
+  border-radius: .5rem;
+  margin-block: 1rem;
+}
+
+h1 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  line-height: 1.25;
+  color: hsl(300, 1%, 23%);
+  margin-block-end: 16px;
+}
+
+h1+p {
+  margin-block-end: 1rem;
+}
+
+.input-controls {
+  display: grid;
+  gap: 1rem;
+  margin-block-end: 1rem;
+}
+
+.input-controls > * {
+  inline-size: 100%;
+  border-radius: .25rem;
+  border: 1px solid;
+}
+
+.user-input {
+  padding: .5rem;
+}
+
+.check-btn {
+  cursor: pointer;
+  background-color: hsl(286, 47%, 55%);
+  border: 0;
+  padding: .5rem;
+  color: white;
+}
+
+.input-controls + p {
+  text-align: center;
+}
+
+.user-text {
+  color: hsl(298, 36%, 69%);
+}
