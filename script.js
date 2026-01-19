@@ -5,12 +5,12 @@ let inputText;
 
 userInput.addEventListener("keyup", function() {
   this.value = this.value.replace(/[^a-z0-9\s]/gi, "");
-  inputText = this.value.trim();
 });
 
 checkButton.addEventListener("click", function () {
   const filterText = userInput.value.replace(/\s+/g, "").toLowerCase();
   const reversedText = filterText.split("").reverse().join("");
+  inputText = userInput.value.trim();
 
   if (filterText) {
     if (filterText === reversedText) {
